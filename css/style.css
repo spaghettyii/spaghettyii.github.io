@@ -1,4 +1,5 @@
 .header-class {
-    width:300px;
-    margin:auto;
+    width: 1000px;
+    margin: auto; /* auto centers */
+    display: flex; /* allows children to be side by side*/
 }
