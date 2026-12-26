@@ -2,13 +2,16 @@ This is where I wil list out my development plan for this website
 
 Things I want:
  - Main page:
-    - I wanna get into writing my thoughts out and listing things about my opinions + projects/technical related stuff
+    - I wanna get into writing my thoughts out and listing things about my opinions +
+      projects/technical related stuff
     - This is the main page people are coming so people should be getting what they want from me here
         - Contact + Resume + etc... (could maybe go on the navbar)
-    - It should be mainly a historical log about what I post/any updates I do on any thing, it should be up here.
+    - It should be mainly a historical log about what I post/any updates I do on any thing, it should
+      be up here.
     - Should I also post stuff about what I learn? Yea
-    - Place where people can log/send messages/comment on my pages for me (interactive!), I should get an email whenever someone sends me a comment/message, I should also be able
-      to delete/modify comments if they seem like doodoo not good for my page
+    - Place where people can log/send messages/comment on my pages for me (interactive!), I should
+      get an email whenever someone sends me a comment/message, I should also be able to delete/modify
+      comments if they seem like doodoo not good for my page
  - About page:
     - Listing what I enjoy, who I am, where I'm from etc. I should make this interesting
     - Wanna add a little gimmick to smth here so my about page can be interactive
@@ -19,24 +22,77 @@ Things I want:
             - This should have a league rank auto updating system + shows last game played
         - Goals/Ambitions:
         - Other shenanigans:
- - Learning page: // I think it would be useful to find a proper distinction between this page and the projects page
-    - This should be a condensed log of what I learned throughout the years. Potentially demonstrating a project or two from the things
+ - Learning page: // I think it would be useful to find a proper distinction between this page and
+   the projects page
+    - This should be a condensed log of what I learned throughout the years. Potentially demonstrating
+      a project or two from the things
       I learned from each course & make it look nice/graphical
-    - Computer Music, Parallel Data structures and algorithms, Database Systems, Algorithmic Textile Design!!!!
+    - Computer Music, Parallel Data structures and algorithms, Database Systems, Algorithmic Textile
+      Design!!!!
  - Projects page:
     - Different languages I learn/demonstrating a project I make with a certain language
-    - I also want to set up an embedded systems project where I set up a camera and my project + a server + a way for the users to interact with the project over my website.
+    - I also want to set up an embedded systems project where I set up a camera and my project + a
+      server + a way for the users to interact with the project over my website.
       I think that'd be pretty funny
     - I also want to add hatsune miku somewhere in my website. this will be pretty nice
  - Blogs page:
-    - I need a feature where I am able to enter an entry to a page. (or this could just be me grinding html + css specific to this page)
-        - Honestly, to hone my html + css skills (for whatever apparent reason), this might just be good to grind html + css skills
-        - Like understanding the basic html + css skills like block elements + inline elements etc. should be enough for me to make a proper blogpost
-        - Do I NEED to make things screen size responsive? NO. But I can first make it appear, then improve upon it. That's what I did for my huedrops project and it worked fine
+    - I need a feature where I am able to enter an entry to a page. (or this could just be me grinding
+      html + css specific to this page)
+        - Honestly, to hone my html + css skills (for whatever apparent reason), this might just be
+          good to grind html + css skills
+        - Like understanding the basic html + css skills like block elements + inline elements etc.
+          should be enough for me to make a proper blogpost
+        - Do I NEED to make things screen size responsive? NO. But I can first make it appear, then
+          improve upon it. That's what I did for my huedrops project and it worked fine
     - Blogs will have a structure
         - Title, Date of publish, Brief (TLDR), Actual content of the blog post
-
 
 I don't know if this will be THE serious page that people look into
  - Could direct the recruiters who come to the main page to the projects + resume page
  - Intended to be a lil goofy so please bare in mind that it's not meant to be the most serious thing ever
+
+Roadmap:
+ 1) Main page
+    1a) Header + Nav bar
+    1b) Decide on a global font to use. This should be clean + matching my style, I could test with
+        multiple candidates
+    1c) Body page
+    1d) Footer with links to Github + LinkedIn + Instagram if I will use + Twitter if I will use
+ 2) About page
+    2a) Copy over Header + Nav bar + Footer
+    2b) Finish creating sections + decide on section style + content
+    2c) Write down the contents for About page
+ 3) Projects page
+    3a) Copy over Header + Nav bar + footer
+    3b) Brief summary of what this project space is. I want to emphasize that I value learning and
+        real experiences and it should be a space for improving/showcasing my understanding of the world
+    3c) Decide how to lay out my projects, I think a grid style layout would be nice
+    3d) Each project should be a new subpage that I list out
+    3e) Project should have a proper layout.
+        1. Hook / Intro / Summary of my final piece
+        2. Logging of what I done with detailed error/debugging experience/learning points
+    3f) Projects can be on-going + Previewable
+        1. I want this to have a separate feature where people can look at my progress of a project
+        2. I could have a different background shade to make it say it's still on-going. Was thinking
+           white for completed and gray for completed, but I want to make it a bigger difference so I
+           can feel better about actually completing a project. Like my projects page should have a
+           lot of the color of success/completion as I can so it looks beautiful :)
+ 4) Learning page
+    4a) Copy over Header + Nav bar + footer
+    4b) Summary of what the learning page is: I want posts here to be a collection of skills. Whether
+        it be math/a new algorithm/physics, it should be something modular enough that I can refer
+        back to in my projects/ other learning posts. I wish to create a map of these learning modules
+        that show what I've learned over the years
+        - Highkey this might overlap a bit with blog posts but I guess blog posts can be learning
+          that's unconventional
+    4c) Decide on layout for learning
+        - Could split into subjects like math, algorithms, physics, electronics, etc.
+ 5) Blogs page
+    5a) Copy over Header + Nav bar + footer
+    5b) Summary of blog pages? Kinda unneccesary. Maybe a pinned blog post as an introduction
+    5c) It should be a stream of blog posts that are easy to digest. May have a like count + view count
+        so I can see what people like to see. I also want it to be a place where people can comment
+    5d) Each blog interesting title + summary + visual(?) if necessary. It could also be interactive
+    5e) Comment section (should be copyable) // lowkey just make a blog post template and save in repo
+ 6) Make buttons interactive
+    6a) I mean HIGHLIGHTS, I mean

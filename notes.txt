@@ -1,0 +1,6 @@
+//
+// notes.txt - Notes to self on web dev
+//
+
+HTML
+ - When thinking about layouts, think about on a block granularity. I.e. isolate header/body/navbar
