@@ -1,5 +1,33 @@
+* {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
 .header-class {
     width: 1000px;
     margin: auto; /* auto centers */
     display: flex; /* allows children to be side by side*/
+}
+
+.logo-img {
+    width: 100px;
+    height: 100px;
+}
+
+.nav-class {
+    display: flex;
+    align-items: flex-end; /* pushes children to bottom */
+    justify-content: flex-start; /* starts children on the left */
+    min-height: auto;
+}
+
+/* Tab elements for navigation */
+.nav-element {
+    color: black;
+    text-decoration: none;
+
+}
+
+.header-title a {
+    color: black;
+    text-decoration: none;
 }

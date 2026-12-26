@@ -1,0 +1,42 @@
+This is where I wil list out my development plan for this website
+
+Things I want:
+ - Main page:
+    - I wanna get into writing my thoughts out and listing things about my opinions + projects/technical related stuff
+    - This is the main page people are coming so people should be getting what they want from me here
+        - Contact + Resume + etc... (could maybe go on the navbar)
+    - It should be mainly a historical log about what I post/any updates I do on any thing, it should be up here.
+    - Should I also post stuff about what I learn? Yea
+    - Place where people can log/send messages/comment on my pages for me (interactive!), I should get an email whenever someone sends me a comment/message, I should also be able
+      to delete/modify comments if they seem like doodoo not good for my page
+ - About page:
+    - Listing what I enjoy, who I am, where I'm from etc. I should make this interesting
+    - Wanna add a little gimmick to smth here so my about page can be interactive
+    - Should be with different tabs:
+        - Background:
+        - Education:
+        - What I like to do:
+            - This should have a league rank auto updating system + shows last game played
+        - Goals/Ambitions:
+        - Other shenanigans:
+ - Learning page: // I think it would be useful to find a proper distinction between this page and the projects page
+    - This should be a condensed log of what I learned throughout the years. Potentially demonstrating a project or two from the things
+      I learned from each course & make it look nice/graphical
+    - Computer Music, Parallel Data structures and algorithms, Database Systems, Algorithmic Textile Design!!!!
+ - Projects page:
+    - Different languages I learn/demonstrating a project I make with a certain language
+    - I also want to set up an embedded systems project where I set up a camera and my project + a server + a way for the users to interact with the project over my website.
+      I think that'd be pretty funny
+    - I also want to add hatsune miku somewhere in my website. this will be pretty nice
+ - Blogs page:
+    - I need a feature where I am able to enter an entry to a page. (or this could just be me grinding html + css specific to this page)
+        - Honestly, to hone my html + css skills (for whatever apparent reason), this might just be good to grind html + css skills
+        - Like understanding the basic html + css skills like block elements + inline elements etc. should be enough for me to make a proper blogpost
+        - Do I NEED to make things screen size responsive? NO. But I can first make it appear, then improve upon it. That's what I did for my huedrops project and it worked fine
+    - Blogs will have a structure
+        - Title, Date of publish, Brief (TLDR), Actual content of the blog post
+
+
+I don't know if this will be THE serious page that people look into
+ - Could direct the recruiters who come to the main page to the projects + resume page
+ - Intended to be a lil goofy so please bare in mind that it's not meant to be the most serious thing ever
