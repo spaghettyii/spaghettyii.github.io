@@ -4,6 +4,8 @@
 
 .header-block {
     height: 200px;
+    max-width: 1000px;
+    margin: auto;
 }
 
 .header-class {
