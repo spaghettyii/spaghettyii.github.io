@@ -17,7 +17,7 @@ Things I want:
     - Wanna add a little gimmick to smth here so my about page can be interactive
     - Should be with different tabs:
         - Background:
-        - Education:
+        - Education: // Classes I've taken
         - What I like to do:
             - This should have a league rank auto updating system + shows last game played
         - Goals/Ambitions:
@@ -62,9 +62,9 @@ Roadmap:
         - Brief welcome message, recent blogs corner, comment feature, songs I like feature
         - Most of these need a JS component so will get to it after the html and css stuff
  2) About page
-    2a) Copy over Header + Nav bar + Footer
-    2b) Finish creating sections + decide on section style + content
-    2c) Write down the contents for About page
+    2a) DONE Copy over Header + Nav bar + Footer
+    2b) DONE Finish creating sections + decide on section style + content
+    2c) Write down the contents for About page // will happen later
  3) Projects page
     3a) Copy over Header + Nav bar + footer
     3b) Brief summary of what this project space is. I want to emphasize that I value learning and
