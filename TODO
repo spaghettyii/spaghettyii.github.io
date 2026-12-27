@@ -56,8 +56,11 @@ Roadmap:
     1a) DONE Header + Nav bar
     1b) DONE Decide on a global font to use. This should be clean + matching my style, I could test with
         multiple candidates
-    1c) Footer with links to Github + LinkedIn + Instagram if I will use + Twitter if I will use
-    1d) Body page
+    1c) DONE Footer with links to Gmail + Github + LinkedIn if I will use + Twitter if I will use
+        - Should also include a Last Updated text where it updates based on github pushes // To be done later
+    1d) DONE Body page
+        - Brief welcome message, recent blogs corner, comment feature, songs I like feature
+        - Most of these need a JS component so will get to it after the html and css stuff
  2) About page
     2a) Copy over Header + Nav bar + Footer
     2b) Finish creating sections + decide on section style + content
@@ -94,5 +97,6 @@ Roadmap:
         so I can see what people like to see. I also want it to be a place where people can comment
     5d) Each blog interesting title + summary + visual(?) if necessary. It could also be interactive
     5e) Comment section (should be copyable) // lowkey just make a blog post template and save in repo
- 6) Make buttons interactive
+ 6) Make buttons interactive // This where JS comes in
     6a) I mean HIGHLIGHTS, I mean
+ 7) Footer Last Updated auto updating feature

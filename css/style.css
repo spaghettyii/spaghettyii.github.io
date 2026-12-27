@@ -17,7 +17,7 @@ h1 {
 }
 
 .header-class {
-    width: 1000px;
+    max-width: inherit;
     margin: auto; /* auto centers */
     display: flex; /* allows children to be side by side*/
 }
@@ -44,6 +44,72 @@ h1 {
     color: black;
 }
 
+.body-block {
+    height: auto;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.body-class {
+    max-width: inherit;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas:
+    "left right"
+}
+.body-class .left-block {
+    grid-area: "left";
+}
+.body-class .right-block {
+    grid-area: "right";
+}
+
+.welcome-block {
+    background-color: #80ef80;
+    border-style: solid;
+    border-width: 2px;
+    border-color: green; /* dis the 4chan green */
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.recent-blogs-block {
+    background-color: red;
+    border-style: solid;
+    border-width: 2px;
+    border-color: brown;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.comments-block {
+    background-color: gray;
+    border-style: solid;
+    border-width: 2px;
+    border-color: brown;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.songs-block {
+    background-color: yellow;
+    border-style: solid;
+    border-width: 2px;
+    border-color: brown;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.smth-fun-block {
+    background-color: cyan;
+    border-style: solid;
+    border-width: 2px;
+    border-color: green;
+    border-radius: 10px;
+    padding: 10px;
+}
+
 .footer-block {
     height: 200px;
     max-width: 1000px;
@@ -51,7 +117,7 @@ h1 {
 }
 
 .footer-class {
-    width: 1000px;
+    max-width: inherit;
     margin: auto;
     display: grid;
     grid-template-columns: 1fr auto 1fr;
@@ -59,14 +125,11 @@ h1 {
     grid-template-areas:
     "left center right"
 }
-.footer-class.contact-text{
+.footer-class .contact-text{
     grid-area: left;
-    padding: 1000px;
-}
-.footer-class.contact-text span { /* Need work here */
     text-align: right;
 }
-.footer-class.last-updated {
+.footer-class .last-updated {
     grid-area: right;
     text-align: right;
 }
