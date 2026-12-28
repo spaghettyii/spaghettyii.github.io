@@ -22,13 +22,6 @@ Things I want:
             - This should have a league rank auto updating system + shows last game played
         - Goals/Ambitions:
         - Other shenanigans:
- - Learning page: // I think it would be useful to find a proper distinction between this page and
-   the projects page
-    - This should be a condensed log of what I learned throughout the years. Potentially demonstrating
-      a project or two from the things
-      I learned from each course & make it look nice/graphical
-    - Computer Music, Parallel Data structures and algorithms, Database Systems, Algorithmic Textile
-      Design!!!!
  - Projects page:
     - Different languages I learn/demonstrating a project I make with a certain language
     - I also want to set up an embedded systems project where I set up a camera and my project + a
@@ -80,16 +73,7 @@ Roadmap:
            white for completed and gray for completed, but I want to make it a bigger difference so I
            can feel better about actually completing a project. Like my projects page should have a
            lot of the color of success/completion as I can so it looks beautiful :)
- 4) Learning page
-    4a) Copy over Header + Nav bar + footer
-    4b) Summary of what the learning page is: I want posts here to be a collection of skills. Whether
-        it be math/a new algorithm/physics, it should be something modular enough that I can refer
-        back to in my projects/ other learning posts. I wish to create a map of these learning modules
-        that show what I've learned over the years
-        - Highkey this might overlap a bit with blog posts but I guess blog posts can be learning
-          that's unconventional
-    4c) Decide on layout for learning
-        - Could split into subjects like math, algorithms, physics, electronics, etc.
+ 4) Scrapping learning, ts gonna be way too much
  5) Blogs page
     5a) Copy over Header + Nav bar + footer
     5b) Summary of blog pages? Kinda unneccesary. Maybe a pinned blog post as an introduction

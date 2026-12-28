@@ -4,3 +4,4 @@
 
 HTML
  - When thinking about layouts, think about on a block granularity. I.e. isolate header/body/navbar
+ - Text centering is text-align: center; and block centering is margin: auto;

@@ -3,6 +3,7 @@
 }
 
 a {
+    color: black;
     text-decoration: none;
 }
 
@@ -33,7 +34,7 @@ h1 {
 
 .nav-bar {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr 1fr; /* must add more here when getting more pages */
+    grid-template-columns: 1fr 1fr 1fr 1fr; /* must add more here when getting more pages */
 }
 .nav-bar a {
     margin: auto; /* auto centers in div */
@@ -94,6 +95,36 @@ h1 {
 .figure-label {
     margin: 4px;
     text-align: center;
+}
+
+.project-right {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-areas:
+    "img description";
+}
+.project-left {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas:
+    "description img";
+}
+.project-right img, .project-left img {
+    grid-area: "img";
+    width: 300px;
+    height: auto;
+}
+.project-description {
+    grid-area: "description";
+}
+.project-description h2 {
+    display: inline-block;
+}
+.project-description .project-date {
+    display: inline-block;
+}
+.project-right .project-description, .project-right p {
+    text-align: right;
 }
 
 .welcome-block {
